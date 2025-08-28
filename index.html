@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Bridge - Tech Job Listing Board</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+            <svg width="300" height="100" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="35" fill="#2563eb" opacity="0.1"/>
+  
+  <!-- Bridge icon as connected hexagons -->
+  <polygon points="25,50 35,35 50,35 60,50 50,65 35,65" fill="#2563eb"/>
+  <polygon points="40,50 50,35 65,35 75,50 65,65 50,65" fill="#1e40af"/>
+  
+  <!-- Connection line -->
+  <line x1="75" y1="50" x2="90" y2="50" stroke="#06b6d4" stroke-width="3"/>
+  
+  <!-- Text with modern styling -->
+  <text x="100" y="40" font-family="Arial, sans-serif" font-size="28" font-weight="300" fill="#1e40af">Tech</text>
+  <text x="100" y="70" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#2563eb">Bridge</text>
+  
+  <!-- Accent dots -->
+  <circle cx="250" cy="35" r="3" fill="#06b6d4"/>
+  <circle cx="265" cy="45" r="2" fill="#10b981"/>
+  <circle cx="255" cy="60" r="2.5" fill="#8b5cf6"/>
+          </svg>
+            
+            <div class="header-search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" placeholder="Search jobs, companies, or skills...">
+            </div>
+
+            <nav class="header-nav">
+                <a href="#" class="nav-link">Browse Jobs</a>
+                <a href="#" class="nav-link">Companies</a>
+                <a href="#" class="nav-link">Login</a>
+                <a href="#" class="btn-primary">Post a Job</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Filter Sidebar -->
+        <aside class="filter-sidebar">
+            <div class="filter-header">
+                <h2 class="filter-title">Filters</h2>
+                <a href="#" class="clear-filters">Clear All</a>
+            </div>
+
+            <!-- Job Role Filter -->
+            <section class="filter-group">
+                <h3>Job Role</h3>
+                <div class="filter-options">
+                    <label class="filter-option">
+                        <input type="checkbox" checked>
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">Frontend Developer</span>
+                        <span class="filter-count">24</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">Backend Developer</span>
+                        <span class="filter-count">18</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">Full Stack Developer</span>
+                        <span class="filter-count">32</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">UI/UX Designer</span>
+                        <span class="filter-count">12</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">DevOps Engineer</span>
+                        <span class="filter-count">8</span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Tech Stack Filter -->
+            <section class="filter-group">
+                <h3>Tech Stack</h3>
+                <div class="filter-options">
+                    <label class="filter-option">
+                        <input type="checkbox" checked>
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">React</span>
+                        <span class="filter-count">45</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">Vue.js</span>
+                        <span class="filter-count">28</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox" checked>
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">Node.js</span>
+                        <span class="filter-count">38</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">Python</span>
+                        <span class="filter-count">22</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">TypeScript</span>
+                        <span class="filter-count">31</span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Location Filter -->
+            <section class="filter-group">
+                <h3>Location</h3>
+                <div class="filter-options">
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">Remote</span>
+                        <span class="filter-count">56</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">New York</span>
+                        <span class="filter-count">23</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">San Francisco</span>
+                        <span class="filter-count">34</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="checkbox">
+                        <div class="filter-checkbox">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <span class="filter-label">London</span>
+                        <span class="filter-count">18</span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Experience Level Filter -->
+            <section class="filter-group">
+                <h3>Experience Level</h3>
+                <div class="experience-buttons">
+                    <button class="experience-btn">Entry Level</button>
+                    <button class="experience-btn active">Mid Level</button>
+                    <button class="experience-btn">Senior Level</button>
+                    <button class="experience-btn">Lead/Principal</button>
+                </div>
+            </section>
+        </aside>
+
+        <!-- Job Listings -->
+        <main class="jobs-section">
+            <div class="jobs-header">
+                <div>
+                    <div class="jobs-count">94 Jobs Found</div>
+                    <div class="jobs-subtitle">Based on your filters</div>
+                </div>
+                <select class="sort-dropdown">
+                    <option>Sort by: Most Recent</option>
+                    <option>Sort by: Salary</option>
+                    <option>Sort by: Company</option>
+                </select>
+            </div>
+
+            <div class="jobs-grid">
+                <!-- Job Card 1 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">G</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">Senior Frontend Developer</h3>
+                            <div class="company-name">Google</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Mountain View, CA
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Join our team to build the next generation of web applications using React, TypeScript, and modern frontend technologies. You'll work on products used by millions of users worldwide.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-react">React</span>
+                        <span class="tech-tag tag-typescript">TypeScript</span>
+                        <span class="tech-tag tag-css">CSS</span>
+                        <span class="tech-tag tag-node">Node.js</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$120k - $180k</div>
+                            <div class="job-posted">2 days ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+
+                <!-- Job Card 2 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">M</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">Full Stack Developer</h3>
+                            <div class="company-name">Microsoft</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Remote
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Work on cutting-edge cloud technologies and help build scalable web applications. Experience with React, Node.js, and Azure is preferred.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-react">React</span>
+                        <span class="tech-tag tag-node">Node.js</span>
+                        <span class="tech-tag tag-typescript">TypeScript</span>
+                        <span class="tech-tag tag-python">Python</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$110k - $160k</div>
+                            <div class="job-posted">1 week ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+
+                <!-- Job Card 3 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">A</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">UI/UX Designer</h3>
+                            <div class="company-name">Apple</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Cupertino, CA
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Design intuitive and beautiful user interfaces for our flagship products. Work closely with engineers to bring designs to life with HTML, CSS, and modern frameworks.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-html">HTML</span>
+                        <span class="tech-tag tag-css">CSS</span>
+                        <span class="tech-tag tag-js">JavaScript</span>
+                        <span class="tech-tag tag-react">React</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$130k - $190k</div>
+                            <div class="job-posted">3 days ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+
+                <!-- Job Card 4 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">N</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">Backend Developer</h3>
+                            <div class="company-name">Netflix</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Los Gatos, CA
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Build and maintain scalable backend services that power Netflix's global streaming platform. Work with microservices, APIs, and cloud infrastructure at massive scale.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-python">Python</span>
+                        <span class="tech-tag tag-node">Node.js</span>
+                        <span class="tech-tag tag-js">JavaScript</span>
+                        <span class="tech-tag tag-typescript">TypeScript</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$140k - $200k</div>
+                            <div class="job-posted">5 days ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+
+                <!-- Job Card 5 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">S</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">Frontend React Developer</h3>
+                            <div class="company-name">Spotify</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                New York, NY
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Create amazing music experiences for millions of users. Work with React, Redux, and modern web technologies to build responsive and performant applications.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-react">React</span>
+                        <span class="tech-tag tag-js">JavaScript</span>
+                        <span class="tech-tag tag-html">HTML</span>
+                        <span class="tech-tag tag-css">CSS</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$100k - $150k</div>
+                            <div class="job-posted">1 day ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+
+                <!-- Job Card 6 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">U</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">DevOps Engineer</h3>
+                            <div class="company-name">Uber</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                San Francisco, CA
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Manage and scale infrastructure for one of the world's largest ride-sharing platforms. Work with Kubernetes, Docker, and cloud technologies.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-python">Python</span>
+                        <span class="tech-tag tag-node">Node.js</span>
+                        <span class="tech-tag tag-typescript">TypeScript</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$125k - $175k</div>
+                            <div class="job-posted">1 week ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+
+                <!-- Job Card 7 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">T</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">Vue.js Developer</h3>
+                            <div class="company-name">Tesla</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Austin, TX
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Build innovative web applications for Tesla's energy and automotive products. Work with Vue.js, modern JavaScript, and cutting-edge web technologies.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-vue">Vue.js</span>
+                        <span class="tech-tag tag-js">JavaScript</span>
+                        <span class="tech-tag tag-typescript">TypeScript</span>
+                        <span class="tech-tag tag-css">CSS</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$105k - $155k</div>
+                            <div class="job-posted">4 days ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+
+                <!-- Job Card 8 -->
+                <article class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">A</div>
+                        <div class="job-meta">
+                            <h3 class="job-title">Full Stack Engineer</h3>
+                            <div class="company-name">Airbnb</div>
+                            <div class="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Remote
+                            </div>
+                        </div>
+                        <i class="fas fa-bookmark job-bookmark"></i>
+                    </div>
+                    <p class="job-description">
+                        Help millions of people find unique places to stay around the world. Work across our entire tech stack from React frontends to scalable backend services.
+                    </p>
+                    <div class="job-tags">
+                        <span class="tech-tag tag-react">React</span>
+                        <span class="tech-tag tag-python">Python</span>
+                        <span class="tech-tag tag-node">Node.js</span>
+                        <span class="tech-tag tag-typescript">TypeScript</span>
+                    </div>
+                    <div class="job-footer">
+                        <div>
+                            <div class="job-salary">$115k - $170k</div>
+                            <div class="job-posted">6 days ago</div>
+                        </div>
+                        <a href="#" class="apply-btn">Apply Now</a>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
